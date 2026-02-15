@@ -49,7 +49,6 @@ Repository directories structure overview:
 │   └── ...         # sub-module or detach with the real project respository
 │
 ├── platform
-│   │
 │   └── mongodb-8.2
 │       ├── README.md
 │       └── docker
@@ -58,9 +57,6 @@ Repository directories structure overview:
 │           └── docker-compose.yml
 │
 ├── resources
-│   ├── apirest         # sub-module or detach with the real project respository
-│   ├── apirest-sample
-│   │   └── ...         # default application to mount on installation
 │   ├── automation
 │   │   ├── local
 │   │   │   └── Makefile
